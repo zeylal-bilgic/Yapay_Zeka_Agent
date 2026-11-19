@@ -1,0 +1,695 @@
+{
+  "mode": "rules",
+  "dataset": "synthetic",
+  "checks": [
+    {
+      "control": "duplicate_reference",
+      "title": "Yinelenen tedarikçi fatura referansı",
+      "count": 12,
+      "interpretation": "Aynı referansın tekrar etmesi inceleme sinyalidir; düzeltme/iptal veya meşru tekrar olabilir.",
+      "examples": [
+        {
+          "vendor_id": "V0178",
+          "vendor_invoice_no": "DUP-V0178-00640",
+          "invoice_ids": [
+            "INV000641",
+            "INV005641"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 25054.6
+        },
+        {
+          "vendor_id": "V0137",
+          "vendor_invoice_no": "DUP-V0137-02114",
+          "invoice_ids": [
+            "INV002115",
+            "INV007115"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 14641.86
+        },
+        {
+          "vendor_id": "V0060",
+          "vendor_invoice_no": "DUP-V0060-02121",
+          "invoice_ids": [
+            "INV002122",
+            "INV007122"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 2182.34
+        },
+        {
+          "vendor_id": "V0019",
+          "vendor_invoice_no": "DUP-V0019-02847",
+          "invoice_ids": [
+            "INV002848",
+            "INV007848"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 21616.44
+        },
+        {
+          "vendor_id": "V0162",
+          "vendor_invoice_no": "DUP-V0162-03378",
+          "invoice_ids": [
+            "INV003379",
+            "INV008379"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 32722.44
+        },
+        {
+          "vendor_id": "V0005",
+          "vendor_invoice_no": "DUP-V0005-03711",
+          "invoice_ids": [
+            "INV003712",
+            "INV008712"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 4286.66
+        },
+        {
+          "vendor_id": "V0014",
+          "vendor_invoice_no": "DUP-V0014-03746",
+          "invoice_ids": [
+            "INV003747",
+            "INV008747"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 11908.26
+        },
+        {
+          "vendor_id": "V0134",
+          "vendor_invoice_no": "DUP-V0134-04072",
+          "invoice_ids": [
+            "INV004073",
+            "INV009073"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 33568.14
+        },
+        {
+          "vendor_id": "V0112",
+          "vendor_invoice_no": "DUP-V0112-04272",
+          "invoice_ids": [
+            "INV004273",
+            "INV009273"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 815.38
+        },
+        {
+          "vendor_id": "V0151",
+          "vendor_invoice_no": "DUP-V0151-04670",
+          "invoice_ids": [
+            "INV004671",
+            "INV009671"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 27815.72
+        },
+        {
+          "vendor_id": "V0033",
+          "vendor_invoice_no": "DUP-V0033-04788",
+          "invoice_ids": [
+            "INV004789",
+            "INV009789"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 4756.28
+        },
+        {
+          "vendor_id": "V0120",
+          "vendor_invoice_no": "DUP-V0120-04795",
+          "invoice_ids": [
+            "INV004796",
+            "INV009796"
+          ],
+          "record_count": 2,
+          "sum_gross_amount": 9242.58
+        }
+      ],
+      "examples_truncated": false
+    },
+    {
+      "control": "po_variance",
+      "title": "Fatura ile sipariş tutarı farkı",
+      "count": 28,
+      "interpretation": "Tutar farkı fiyat, miktar, vergi, kur, kısmi teslimat veya veri hatasıyla açıklanabilir; kaynak belge karşılaştırılmalıdır.",
+      "examples": [
+        {
+          "invoice_id": "INV003899",
+          "vendor_id": "V0085",
+          "po_id": "PO003899",
+          "invoice_amount": 29500.0,
+          "po_expected_amount": 277.48,
+          "difference": 29222.52,
+          "difference_percent": 10531.4
+        },
+        {
+          "invoice_id": "INV004247",
+          "vendor_id": "V0081",
+          "po_id": "PO004247",
+          "invoice_amount": 118000.0,
+          "po_expected_amount": 1887.27,
+          "difference": 116112.73,
+          "difference_percent": 6152.42
+        },
+        {
+          "invoice_id": "INV004364",
+          "vendor_id": "V0131",
+          "po_id": "PO004364",
+          "invoice_amount": 59000.0,
+          "po_expected_amount": 1147.15,
+          "difference": 57852.85,
+          "difference_percent": 5043.18
+        },
+        {
+          "invoice_id": "INV001920",
+          "vendor_id": "V0110",
+          "po_id": "PO001920",
+          "invoice_amount": 118000.0,
+          "po_expected_amount": 2549.18,
+          "difference": 115450.82,
+          "difference_percent": 4528.94
+        },
+        {
+          "invoice_id": "INV004451",
+          "vendor_id": "V0170",
+          "po_id": "PO004451",
+          "invoice_amount": 59000.0,
+          "po_expected_amount": 1459.14,
+          "difference": 57540.86,
+          "difference_percent": 3943.48
+        },
+        {
+          "invoice_id": "INV003955",
+          "vendor_id": "V0022",
+          "po_id": "PO003955",
+          "invoice_amount": 11800.0,
+          "po_expected_amount": 343.97,
+          "difference": 11456.03,
+          "difference_percent": 3330.53
+        },
+        {
+          "invoice_id": "INV002423",
+          "vendor_id": "V0126",
+          "po_id": "PO002423",
+          "invoice_amount": 59000.0,
+          "po_expected_amount": 2730.23,
+          "difference": 56269.77,
+          "difference_percent": 2060.99
+        },
+        {
+          "invoice_id": "INV001929",
+          "vendor_id": "V0021",
+          "po_id": "PO001929",
+          "invoice_amount": 29500.0,
+          "po_expected_amount": 1560.59,
+          "difference": 27939.41,
+          "difference_percent": 1790.31
+        },
+        {
+          "invoice_id": "INV004510",
+          "vendor_id": "V0146",
+          "po_id": "PO004510",
+          "invoice_amount": 118000.0,
+          "po_expected_amount": 8923.99,
+          "difference": 109076.01,
+          "difference_percent": 1222.28
+        },
+        {
+          "invoice_id": "INV000101",
+          "vendor_id": "V0069",
+          "po_id": "PO000101",
+          "invoice_amount": 11800.0,
+          "po_expected_amount": 1239.53,
+          "difference": 10560.47,
+          "difference_percent": 851.97
+        },
+        {
+          "invoice_id": "INV001842",
+          "vendor_id": "V0032",
+          "po_id": "PO001842",
+          "invoice_amount": 59000.0,
+          "po_expected_amount": 6784.03,
+          "difference": 52215.97,
+          "difference_percent": 769.69
+        },
+        {
+          "invoice_id": "INV000384",
+          "vendor_id": "V0180",
+          "po_id": "PO000384",
+          "invoice_amount": 29500.0,
+          "po_expected_amount": 3526.26,
+          "difference": 25973.74,
+          "difference_percent": 736.58
+        },
+        {
+          "invoice_id": "INV000293",
+          "vendor_id": "V0018",
+          "po_id": "PO000293",
+          "invoice_amount": 2575.67,
+          "po_expected_amount": 2077.15,
+          "difference": 498.52,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV000440",
+          "vendor_id": "V0066",
+          "po_id": "PO000440",
+          "invoice_amount": 953.82,
+          "po_expected_amount": 769.21,
+          "difference": 184.61,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV000478",
+          "vendor_id": "V0136",
+          "po_id": "PO000478",
+          "invoice_amount": 1877.62,
+          "po_expected_amount": 1514.21,
+          "difference": 363.41,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV000522",
+          "vendor_id": "V0003",
+          "po_id": "PO000522",
+          "invoice_amount": 8089.14,
+          "po_expected_amount": 6523.5,
+          "difference": 1565.64,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV000558",
+          "vendor_id": "V0104",
+          "po_id": "PO000558",
+          "invoice_amount": 9303.56,
+          "po_expected_amount": 7502.87,
+          "difference": 1800.69,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV000848",
+          "vendor_id": "V0013",
+          "po_id": "PO000848",
+          "invoice_amount": 4825.37,
+          "po_expected_amount": 3891.43,
+          "difference": 933.94,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV001278",
+          "vendor_id": "V0051",
+          "po_id": "PO001278",
+          "invoice_amount": 9663.8,
+          "po_expected_amount": 7793.39,
+          "difference": 1870.41,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV001485",
+          "vendor_id": "V0085",
+          "po_id": "PO001485",
+          "invoice_amount": 7548.51,
+          "po_expected_amount": 6087.51,
+          "difference": 1461.0,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV002354",
+          "vendor_id": "V0157",
+          "po_id": "PO002354",
+          "invoice_amount": 1349.8,
+          "po_expected_amount": 1088.55,
+          "difference": 261.25,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV002515",
+          "vendor_id": "V0031",
+          "po_id": "PO002515",
+          "invoice_amount": 1398.19,
+          "po_expected_amount": 1127.57,
+          "difference": 270.62,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV002737",
+          "vendor_id": "V0098",
+          "po_id": "PO002737",
+          "invoice_amount": 6647.37,
+          "po_expected_amount": 5360.78,
+          "difference": 1286.59,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV003079",
+          "vendor_id": "V0059",
+          "po_id": "PO003079",
+          "invoice_amount": 1525.62,
+          "po_expected_amount": 1230.34,
+          "difference": 295.28,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV003437",
+          "vendor_id": "V0091",
+          "po_id": "PO003437",
+          "invoice_amount": 2605.75,
+          "po_expected_amount": 2101.41,
+          "difference": 504.34,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV003920",
+          "vendor_id": "V0101",
+          "po_id": "PO003920",
+          "invoice_amount": 12488.59,
+          "po_expected_amount": 10071.44,
+          "difference": 2417.15,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV004467",
+          "vendor_id": "V0050",
+          "po_id": "PO004467",
+          "invoice_amount": 2422.02,
+          "po_expected_amount": 1953.24,
+          "difference": 468.78,
+          "difference_percent": 24.0
+        },
+        {
+          "invoice_id": "INV004607",
+          "vendor_id": "V0016",
+          "po_id": "PO004607",
+          "invoice_amount": 9798.72,
+          "po_expected_amount": 7902.19,
+          "difference": 1896.53,
+          "difference_percent": 24.0
+        }
+      ],
+      "examples_truncated": false
+    },
+    {
+      "control": "approval_limit",
+      "title": "Temsili onay limiti aşımı",
+      "count": 12,
+      "interpretation": "Bu örnek limit, gerçek şirket yetki matrisi değildir. Yetki, ek onay ve istisna kayıtları doğrulanmalıdır.",
+      "examples": [
+        {
+          "invoice_id": "INV001920",
+          "vendor_id": "V0110",
+          "gross_amount": 118000.0,
+          "approval_limit": 100000.0,
+          "limit_excess": 18000.0,
+          "approved_by": "USR024"
+        },
+        {
+          "invoice_id": "INV004247",
+          "vendor_id": "V0081",
+          "gross_amount": 118000.0,
+          "approval_limit": 100000.0,
+          "limit_excess": 18000.0,
+          "approved_by": null
+        },
+        {
+          "invoice_id": "INV004510",
+          "vendor_id": "V0146",
+          "gross_amount": 118000.0,
+          "approval_limit": 100000.0,
+          "limit_excess": 18000.0,
+          "approved_by": "USR015"
+        },
+        {
+          "invoice_id": "INV001842",
+          "vendor_id": "V0032",
+          "gross_amount": 59000.0,
+          "approval_limit": 50000.0,
+          "limit_excess": 9000.0,
+          "approved_by": "USR012"
+        },
+        {
+          "invoice_id": "INV002423",
+          "vendor_id": "V0126",
+          "gross_amount": 59000.0,
+          "approval_limit": 50000.0,
+          "limit_excess": 9000.0,
+          "approved_by": "USR020"
+        },
+        {
+          "invoice_id": "INV004364",
+          "vendor_id": "V0131",
+          "gross_amount": 59000.0,
+          "approval_limit": 50000.0,
+          "limit_excess": 9000.0,
+          "approved_by": "USR012"
+        },
+        {
+          "invoice_id": "INV004451",
+          "vendor_id": "V0170",
+          "gross_amount": 59000.0,
+          "approval_limit": 50000.0,
+          "limit_excess": 9000.0,
+          "approved_by": "USR022"
+        },
+        {
+          "invoice_id": "INV000384",
+          "vendor_id": "V0180",
+          "gross_amount": 29500.0,
+          "approval_limit": 25000.0,
+          "limit_excess": 4500.0,
+          "approved_by": "USR023"
+        },
+        {
+          "invoice_id": "INV001929",
+          "vendor_id": "V0021",
+          "gross_amount": 29500.0,
+          "approval_limit": 25000.0,
+          "limit_excess": 4500.0,
+          "approved_by": "USR021"
+        },
+        {
+          "invoice_id": "INV003899",
+          "vendor_id": "V0085",
+          "gross_amount": 29500.0,
+          "approval_limit": 25000.0,
+          "limit_excess": 4500.0,
+          "approved_by": "USR028"
+        },
+        {
+          "invoice_id": "INV000101",
+          "vendor_id": "V0069",
+          "gross_amount": 11800.0,
+          "approval_limit": 10000.0,
+          "limit_excess": 1800.0,
+          "approved_by": "USR027"
+        },
+        {
+          "invoice_id": "INV003955",
+          "vendor_id": "V0022",
+          "gross_amount": 11800.0,
+          "approval_limit": 10000.0,
+          "limit_excess": 1800.0,
+          "approved_by": "USR002"
+        }
+      ],
+      "examples_truncated": false
+    },
+    {
+      "control": "paid_without_approval",
+      "title": "Onay alanı boşken ödeme kaydı",
+      "count": 10,
+      "interpretation": "Alan boşluğu otomatik olarak onayın hiç alınmadığını kanıtlamaz; farklı onay kanalı, aktarım veya kayıt eşlemesi incelenmelidir.",
+      "examples": [
+        {
+          "invoice_id": "INV000952",
+          "vendor_id": "V0143",
+          "gross_amount": 9856.52,
+          "paid_amount": 9856.52,
+          "payment_date": "2025-10-06",
+          "payment_reference": "PAY-NOAPP-00951"
+        },
+        {
+          "invoice_id": "INV000275",
+          "vendor_id": "V0147",
+          "gross_amount": 8599.59,
+          "paid_amount": 8599.59,
+          "payment_date": "2026-03-06",
+          "payment_reference": "PAY-NOAPP-00274"
+        },
+        {
+          "invoice_id": "INV000256",
+          "vendor_id": "V0106",
+          "gross_amount": 8550.04,
+          "paid_amount": 8550.04,
+          "payment_date": "2026-05-09",
+          "payment_reference": "PAY-NOAPP-00255"
+        },
+        {
+          "invoice_id": "INV003714",
+          "vendor_id": "V0083",
+          "gross_amount": 5737.22,
+          "paid_amount": 5737.22,
+          "payment_date": "2025-07-15",
+          "payment_reference": "PAY-NOAPP-03713"
+        },
+        {
+          "invoice_id": "INV001903",
+          "vendor_id": "V0094",
+          "gross_amount": 3173.44,
+          "paid_amount": 3173.44,
+          "payment_date": "2025-10-03",
+          "payment_reference": "PAY-NOAPP-01902"
+        },
+        {
+          "invoice_id": "INV004693",
+          "vendor_id": "V0101",
+          "gross_amount": 1849.21,
+          "paid_amount": 1849.21,
+          "payment_date": "2026-07-13",
+          "payment_reference": "PAY-NOAPP-04692"
+        },
+        {
+          "invoice_id": "INV002365",
+          "vendor_id": "V0117",
+          "gross_amount": 1606.88,
+          "paid_amount": 1606.88,
+          "payment_date": "2025-01-30",
+          "payment_reference": "PAY-NOAPP-02364"
+        },
+        {
+          "invoice_id": "INV000604",
+          "vendor_id": "V0028",
+          "gross_amount": 1490.62,
+          "paid_amount": 1490.62,
+          "payment_date": "2025-08-05",
+          "payment_reference": "PAY-NOAPP-00603"
+        },
+        {
+          "invoice_id": "INV004539",
+          "vendor_id": "V0068",
+          "gross_amount": 738.83,
+          "paid_amount": 738.83,
+          "payment_date": "2026-05-21",
+          "payment_reference": "PAY-NOAPP-04538"
+        },
+        {
+          "invoice_id": "INV001257",
+          "vendor_id": "V0017",
+          "gross_amount": 655.45,
+          "paid_amount": 655.45,
+          "payment_date": "2025-02-05",
+          "payment_reference": "PAY-NOAPP-01256"
+        }
+      ],
+      "examples_truncated": false
+    },
+    {
+      "control": "same_day_cluster",
+      "title": "Aynı gün tedarikçi fatura grubu",
+      "count": 8,
+      "interpretation": "Toplamın limit üstünde olması bölme yapıldığını göstermez; ayrı teslimatlar, siparişler ve onay akışıyla doğrulayın.",
+      "examples": [
+        {
+          "vendor_id": "VSPLIT007",
+          "invoice_date": "2026-02-13",
+          "invoice_ids": [
+            "INV000032",
+            "INV004737"
+          ],
+          "invoice_count": 2,
+          "daily_total": 32000.0,
+          "largest_single_limit": 25000.0
+        },
+        {
+          "vendor_id": "VSPLIT003",
+          "invoice_date": "2026-02-05",
+          "invoice_ids": [
+            "INV001001",
+            "INV001997"
+          ],
+          "invoice_count": 2,
+          "daily_total": 32000.0,
+          "largest_single_limit": 25000.0
+        },
+        {
+          "vendor_id": "VSPLIT004",
+          "invoice_date": "2026-02-07",
+          "invoice_ids": [
+            "INV001208",
+            "INV001362"
+          ],
+          "invoice_count": 2,
+          "daily_total": 32000.0,
+          "largest_single_limit": 25000.0
+        },
+        {
+          "vendor_id": "VSPLIT001",
+          "invoice_date": "2026-02-01",
+          "invoice_ids": [
+            "INV001223",
+            "INV004518"
+          ],
+          "invoice_count": 2,
+          "daily_total": 32000.0,
+          "largest_single_limit": 25000.0
+        },
+        {
+          "vendor_id": "VSPLIT008",
+          "invoice_date": "2026-02-15",
+          "invoice_ids": [
+            "INV001727",
+            "INV004544"
+          ],
+          "invoice_count": 2,
+          "daily_total": 32000.0,
+          "largest_single_limit": 25000.0
+        },
+        {
+          "vendor_id": "VSPLIT006",
+          "invoice_date": "2026-02-11",
+          "invoice_ids": [
+            "INV001756",
+            "INV004116"
+          ],
+          "invoice_count": 2,
+          "daily_total": 32000.0,
+          "largest_single_limit": 25000.0
+        },
+        {
+          "vendor_id": "VSPLIT002",
+          "invoice_date": "2026-02-03",
+          "invoice_ids": [
+            "INV001857",
+            "INV003701"
+          ],
+          "invoice_count": 2,
+          "daily_total": 32000.0,
+          "largest_single_limit": 25000.0
+        },
+        {
+          "vendor_id": "VSPLIT005",
+          "invoice_date": "2026-02-09",
+          "invoice_ids": [
+            "INV001990",
+            "INV003175"
+          ],
+          "invoice_count": 2,
+          "daily_total": 32000.0,
+          "largest_single_limit": 25000.0
+        }
+      ],
+      "examples_truncated": false
+    }
+  ],
+  "agent_plan_and_summary": "Kural modu: tüm izinli kontroller sabit ve tekrarlanabilir sırayla çalıştırıldı. LLM çağrısı yapılmadı.",
+  "tool_calls": [
+    "check_duplicate_invoice_references",
+    "check_purchase_order_variance",
+    "check_approval_limit",
+    "check_payment_without_approval",
+    "check_same_day_vendor_clusters"
+  ]
+}

@@ -1,0 +1,79 @@
+﻿invoice_id,scenario,note
+INV004273,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV009273,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV004671,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV009671,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV003379,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV008379,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV004796,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV009796,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV004073,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV009073,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV004789,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV009789,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV003712,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV008712,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV002122,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV007122,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV002115,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV007115,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV000641,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV005641,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV002848,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV007848,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV003747,duplicate_invoice,Aynı tedarikçi/fatura referansı ikinci kayıtta tekrarlandı.
+INV008747,duplicate_invoice,Aynı tedarikçi/fatura referansı ilk kayıtta tekrarlandı.
+INV000848,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV000440,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV001278,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV003920,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV004607,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV003079,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV003437,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV002737,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV000293,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV000478,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV002515,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV000522,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV000558,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV002354,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV001485,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV004467,po_amount_variance,Sipariş tutarından kasıtlı olarak belirgin farklılaştırıldı.
+INV004364,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV001842,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV001920,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV001929,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV003899,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV004510,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV004451,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV002423,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV003955,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV000384,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV000101,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV004247,approval_limit_breach,"Örnek senaryoda tutar, kayıttaki temsili onay limitini aşıyor."
+INV004693,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV000275,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV001257,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV000604,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV004539,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV000952,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV002365,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV000256,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV001903,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV003714,paid_without_approval,"Sentetik kayıtta ödeme var, onay alanı boş bırakıldı."
+INV004518,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV001223,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV001857,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV003701,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV001997,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV001001,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV001362,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV001208,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV001990,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV003175,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV004116,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV001756,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV004737,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV000032,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV001727,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
+INV004544,same_day_threshold_cluster,İki ayrı faturanın günlük toplamı temsili onay limitini aşıyor; tek başına bölme kanıtı değildir.
